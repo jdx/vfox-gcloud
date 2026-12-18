@@ -23,6 +23,6 @@ jobs:
       - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
       - run: mise x hk -- hk check --all
         env:
-          # jactionlint's online checks (known-vulnerable actions, impostor commits, stale refs) run in CI only.
-          JACTIONLINT_ONLINE: 1
+          # arbitre's online checks (known-vulnerable actions, impostor commits, stale refs) run in CI only.
+          ARBITRE_ONLINE: 1
           GITHUB_TOKEN: ${{ github.token }}

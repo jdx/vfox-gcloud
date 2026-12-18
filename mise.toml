@@ -3,7 +3,7 @@ MISE_USE_VERSIONS_HOST = "0"
 
 [tools]
 hk = "latest"
-jactionlint = "latest"
+arbitre = "latest"
 lua = "5.4"
 lua-language-server = "latest"
 pkl = "latest"
